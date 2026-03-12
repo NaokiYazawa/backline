@@ -1,0 +1,3 @@
+{
+  "extends": "@backline/config/tsconfig.base.json"
+}

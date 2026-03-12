@@ -1,0 +1,26 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "workspaces": {
+    ".": {},
+    "apps/web": {
+      "ignoreDependencies": ["tailwindcss"],
+      "ignore": ["src/lib/auth-server.ts"]
+    },
+    "packages/backend": {
+      "entry": ["convex/**/*.ts"],
+      "project": ["convex/**/*.ts"]
+    },
+    "packages/config": {},
+    "packages/env": {},
+    "packages/ui": {
+      "entry": [
+        "src/components/**/*.tsx",
+        "!src/components/ui/**",
+        "src/lib/**/*.ts",
+        "src/hooks/**/*.ts",
+        "src/styles/*"
+      ],
+      "project": ["src/**/*.{ts,tsx}", "!src/components/ui/**"]
+    }
+  }
+}

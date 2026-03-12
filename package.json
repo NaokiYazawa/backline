@@ -1,0 +1,30 @@
+{
+  "name": "backline",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "dev:server": "turbo -F @backline/backend dev",
+    "dev:setup": "turbo -F @backline/backend dev:setup",
+    "check": "biome check --write .",
+    "knip": "knip"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@backline/config": "workspace:*",
+    "@biomejs/biome": "^2.2.0",
+    "@types/node": "^25.3.5",
+    "knip": "^5.86.0",
+    "turbo": "^2.8.12",
+    "typescript": "catalog:"
+  },
+  "packageManager": "pnpm@10.23.0"
+}
